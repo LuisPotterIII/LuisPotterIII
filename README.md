@@ -1,16 +1,26 @@
-## Hi there 👋
+# Luis-Fernando
+# Hola, soy Luis Fernando 👋
 
-<!--
-**LuisPotterIII/LuisPotterIII** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ingeniero en Computación.
 
-Here are some ideas to get you started:
+💻 Python | SQL | Data Analysis  
+📊 Pandas | NumPy | Matplotlib  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Proyectos destacados
+
+🔹 Sistema de control de asistencia con QR  
+🔹 Análisis de reseñas de cursos  
+🔹 Aplicación de gestión de biblioteca  
+
+## Tecnologías
+
+Python  
+SQL  
+Pandas  
+NumPy  
+Matplotlib  
+SQLite  
+
+## Contacto
+
+https://github.com/LuisPotterIII
